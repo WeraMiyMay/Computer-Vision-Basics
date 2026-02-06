@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🍫 Chocolate Detection Using OpenCV  
+#  Chocolate Detection Using OpenCV  
 ### *Color Segmentation · Contour Analysis · Computer Vision Basics*
 
 </div>
 
-## 📌 Overview
+##  Overview
 This project demonstrates how to detect **chocolate pieces in an image** using classical computer vision techniques — without machine learning or neural networks.  
 The approach is based on:
 
@@ -19,7 +19,7 @@ It is a simple yet effective real-world example of using OpenCV for object detec
 
 ---
 
-## 🧠 How the Detection Works
+##  How the Detection Works
 
 ### 1. **Image loading**
 The program reads the input image in BGR format.
@@ -31,7 +31,7 @@ HSV color space allows easier color-based segmentation.
 A specific HSV color interval is selected to detect chocolate regions:
 
 
-## ▶️ Usage
+##  Usage
 Install requirements:
 
 ```bash
